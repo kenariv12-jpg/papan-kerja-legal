@@ -15,7 +15,7 @@ Dengan mendaftarkan akun, mengakses, atau menggunakan Aplikasi, Anda menyatakan:
 
 **Jika Anda tidak menyetujui S&K ini, jangan mendaftar atau menggunakan Aplikasi.**
 
-S&K ini berlaku efektif sejak **11 November 2026** (pembaruan terakhir: 11 November 2026) dan menggantikan setiap versi sebelumnya.
+S&K ini berlaku efektif sejak **27 November 2026** (pembaruan terakhir: 27 November 2026) dan menggantikan setiap versi sebelumnya.
 
 ### 2. Definisi
 
@@ -165,9 +165,9 @@ Papan Kerja memungut **Biaya Platform sebesar 10% (sepuluh persen)** dari nilai 
 - **Rp 2.000** apabila dibayar dari saldo Dompet;
 - apabila dibayar langsung (bank, e-wallet, atau QRIS), biayanya bertingkat sesuai nilai Tugas: Rp 5.000 untuk nilai Rp 35.000 sampai Rp 250.000; Rp 10.000 untuk nilai di atas Rp 250.000 sampai Rp 500.000; Rp 20.000 untuk nilai di atas Rp 500.000 sampai Rp 1.000.000; dan selanjutnya bertambah Rp 10.000 untuk setiap kenaikan nilai Rp 500.000.
 
-Biaya Layanan Posting tidak dikembalikan, kecuali Tugas dibatalkan oleh Pemberi Tugas dalam 1 (satu) menit setelah diposting dan belum ada pelamar; dalam hal tersebut Biaya Layanan Posting dikembalikan ke Dompet Pemberi Tugas, termasuk untuk Tugas yang dibayar langsung (bank, e-wallet, atau QRIS).
+Biaya Layanan Posting tidak dikembalikan apabila Tugas dibatalkan, kapan pun pembatalan dilakukan, baik Tugas tersebut dibayar dari saldo Dompet maupun dibayar langsung (bank, e-wallet, atau QRIS).
 
-**Pembatalan sebelum ada Pekerja dan Tugas kedaluwarsa.** Pemberi Tugas dapat membatalkan Tugas yang belum memiliki Pekerja yang diterima tanpa strike pembatalan. Apabila Tugas dibatalkan sebelum ada Pekerja yang diterima, atau masa tayang Tugas berakhir tanpa ada Pekerja yang diterima (kedaluwarsa), seluruh nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas. Biaya Layanan Posting dan Biaya Tugas Mendesak tidak dikembalikan, kecuali Biaya Layanan Posting pada pembatalan dalam 1 (satu) menit sebagaimana di atas.
+**Pembatalan sebelum ada Pekerja dan Tugas kedaluwarsa.** Pemberi Tugas dapat membatalkan Tugas yang belum memiliki Pekerja yang diterima tanpa strike pembatalan. Apabila Tugas dibatalkan sebelum ada Pekerja yang diterima, atau masa tayang Tugas berakhir tanpa ada Pekerja yang diterima (kedaluwarsa), seluruh nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas. Biaya Layanan Posting dan Biaya Tugas Mendesak tidak dikembalikan.
 
 **Pembatalan oleh Pekerja.** Apabila Pekerja membatalkan Tugas setelah diterima (sebelum mengirim bukti pekerjaan), seluruh nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas dan Pekerja tidak menerima pembayaran. Biaya Layanan Posting dan Biaya Tugas Mendesak tidak dikembalikan. Pekerja menerima strike pembatalan (Pasal 12.1).
 
@@ -179,7 +179,7 @@ Contoh: Tugas senilai Rp 100.000 yang diposting dengan saldo Dompet.
 Apabila Tugas yang sama dibayar langsung, Biaya Layanan Posting-nya Rp 5.000, sehingga Pemberi Tugas membayar Rp 105.000; jumlah yang diterima Pekerja tetap Rp 90.000.
 
 
-**Biaya Tugas Mendesak.** Pemberi Tugas yang menandai Tugas sebagai "Mendesak" dikenakan biaya tambahan sebesar **Rp 15.000** per Tugas, di luar Biaya Platform dan Biaya Layanan Posting, yang dibayarkan saat memposting Tugas. Biaya Tugas Mendesak tidak dikembalikan apabila Tugas dibatalkan, termasuk pembatalan dalam 1 (satu) menit setelah diposting sebagaimana di atas (yang dikembalikan hanya Biaya Layanan Posting); satu-satunya pengecualian adalah pembayaran yang masuk setelah pembayaran langsung dibatalkan, sebagaimana diatur di bawah ini.
+**Biaya Tugas Mendesak.** Pemberi Tugas yang menandai Tugas sebagai "Mendesak" dikenakan biaya tambahan sebesar **Rp 15.000** per Tugas, di luar Biaya Platform dan Biaya Layanan Posting, yang dibayarkan saat memposting Tugas. Biaya Tugas Mendesak tidak dikembalikan apabila Tugas dibatalkan; satu-satunya pengecualian adalah pembayaran yang masuk setelah pembayaran langsung dibatalkan, sebagaimana diatur di bawah ini.
 
 **Pembayaran langsung yang dibatalkan.** Apabila Pemberi Tugas membatalkan pembayaran langsung tetapi pembayaran tetap diselesaikan pada halaman pembayaran yang masih terbuka, Tugas tidak dibuat. Dana yang masuk dikreditkan ke Dompet Pemberi Tugas seperti top-up: nilai Tugas dan Biaya Tugas Mendesak (bila ada) dikreditkan, sedangkan Biaya Layanan Posting untuk pembayaran langsung tidak dikembalikan. Pemberi Tugas diberi tahu melalui notifikasi. Layar posting Tugas menampilkan peringatan mengenai hal ini.
 
@@ -568,7 +568,7 @@ By registering, accessing, or using the App, you confirm that:
 
 **If you do not agree to these Terms, do not register or use the App.**
 
-These Terms are effective from **11 November 2026** (last updated: 11 November 2026) and supersede all prior versions.
+These Terms are effective from **27 November 2026** (last updated: 27 November 2026) and supersede all prior versions.
 
 ### 2. Definitions
 
