@@ -18,7 +18,7 @@ Akun Anda langsung dihapus dan tidak bisa dikembalikan.
 - tidak ada tugas yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja, termasuk tugas yang masih dibuka menunggu pelamar, sedang berjalan, menunggu konfirmasi, atau dalam negosiasi, keberatan, maupun sengketa;
 - akun tidak sedang ditangguhkan, diblokir, atau dalam proses penghapusan oleh Tim Papan Kerja (hubungi kami lebih dulu); penangguhan otomatis karena strike pembatalan tidak menghalangi penghapusan.
 
-Sisa saldo di bawah batas minimum penarikan (Rp35.000) yang tidak dapat dicairkan akan hangus saat akun dihapus.
+Sisa saldo di bawah batas minimum penarikan (Rp15.000) yang tidak dapat dicairkan akan hangus saat akun dihapus.
 
 ### Tidak bisa membuka aplikasi?
 
@@ -80,7 +80,7 @@ Your account is deleted immediately and cannot be restored.
 - you have no unfinished job, as Task Poster or Worker, including a job still open for applicants, in progress, awaiting confirmation, or in negotiation, objection, or dispute;
 - the account is not suspended, banned, or being deleted by the Papan Kerja Team (contact us first); an automatic suspension for cancellation strikes does not block deletion.
 
-A remaining balance below the minimum withdrawal amount (Rp35,000) that cannot be withdrawn is forfeited when the account is deleted.
+A remaining balance below the minimum withdrawal amount (Rp15,000) that cannot be withdrawn is forfeited when the account is deleted.
 
 ### Can't open the app?
 

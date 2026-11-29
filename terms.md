@@ -15,7 +15,7 @@ Dengan mendaftarkan akun, mengakses, atau menggunakan Aplikasi, Anda menyatakan:
 
 **Jika Anda tidak menyetujui S&K ini, jangan mendaftar atau menggunakan Aplikasi.**
 
-S&K ini berlaku efektif sejak **27 November 2026** (pembaruan terakhir: 27 November 2026) dan menggantikan setiap versi sebelumnya.
+S&K ini berlaku efektif sejak **29 November 2026** (pembaruan terakhir: 29 November 2026) dan menggantikan setiap versi sebelumnya.
 
 ### 2. Definisi
 
@@ -192,7 +192,7 @@ Pengguna dapat melakukan top-up Dompet melalui metode pembayaran yang tersedia d
 #### 8.3. Penarikan Dana (Withdrawal)
 
 Pekerja dan Pemberi Tugas dapat menarik saldo Dompet ke rekening bank atau akun e-wallet (GoPay/OVO/DANA) yang terdaftar di Aplikasi atas nama Anda sendiri, dengan ketentuan:
-- **Minimum penarikan**: Rp 35.000 per transaksi.
+- **Minimum penarikan**: Rp 15.000 per transaksi.
 - **Biaya penarikan**: Rp 5.000 flat untuk semua jumlah penarikan.
 - **Batas penarikan per transaksi**: Rp 15.000.000.
 - **Batas penarikan harian**: Rp 30.000.000 per pengguna per hari kalender WIB.
@@ -428,7 +428,7 @@ Anda dapat menghapus Akun Anda kapan saja melalui menu Profil → Pengaturan →
 - Menghapus data pribadi Anda sesuai Kebijakan Privasi;
 - Tidak menghapus data yang wajib atau perlu kami simpan untuk jangka waktu tertentu, yaitu catatan transaksi keuangan, riwayat Tugas yang sudah selesai, dibatalkan, atau kedaluwarsa termasuk keberatan dan sengketanya, pesan obrolan, pesan kepada Tim Papan Kerja, laporan, rating, dan log audit, sebagaimana diatur dalam Kebijakan Privasi bagian 7.
 
-Aplikasi akan menolak penghapusan Akun sampai: saldo Dompet yang masih dapat dicairkan sudah dicairkan dan tidak ada penarikan yang sedang diproses; tidak ada Tugas yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja, termasuk Tugas yang masih dibuka menunggu pelamar, sedang berjalan, menunggu konfirmasi, atau dalam negosiasi, keberatan, maupun sengketa; dan Akun tidak sedang ditangguhkan, diblokir, atau dalam proses penghapusan oleh Papan Kerja (penangguhan otomatis karena strike pembatalan, Pasal 12.1, tidak menghalangi penghapusan). Sisa saldo di bawah batas minimum penarikan (Rp35.000) yang tidak dapat dicairkan akan hangus saat Akun dihapus.
+Aplikasi akan menolak penghapusan Akun sampai: saldo Dompet yang masih dapat dicairkan sudah dicairkan dan tidak ada penarikan yang sedang diproses; tidak ada Tugas yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja, termasuk Tugas yang masih dibuka menunggu pelamar, sedang berjalan, menunggu konfirmasi, atau dalam negosiasi, keberatan, maupun sengketa; dan Akun tidak sedang ditangguhkan, diblokir, atau dalam proses penghapusan oleh Papan Kerja (penangguhan otomatis karena strike pembatalan, Pasal 12.1, tidak menghalangi penghapusan). Sisa saldo di bawah batas minimum penarikan (Rp15.000) yang tidak dapat dicairkan akan hangus saat Akun dihapus.
 
 #### 13.2. Penghentian oleh Papan Kerja
 
@@ -568,7 +568,7 @@ By registering, accessing, or using the App, you confirm that:
 
 **If you do not agree to these Terms, do not register or use the App.**
 
-These Terms are effective from **27 November 2026** (last updated: 27 November 2026) and supersede all prior versions.
+These Terms are effective from **29 November 2026** (last updated: 29 November 2026) and supersede all prior versions.
 
 ### 2. Definitions
 
