@@ -15,7 +15,7 @@ Dengan mendaftarkan akun, mengakses, atau menggunakan Aplikasi, Anda menyatakan:
 
 **Jika Anda tidak menyetujui S&K ini, jangan mendaftar atau menggunakan Aplikasi.**
 
-S&K ini berlaku efektif sejak **29 November 2026** (pembaruan terakhir: 29 November 2026) dan menggantikan setiap versi sebelumnya.
+S&K ini berlaku efektif sejak **30 November 2026** (pembaruan terakhir: 30 November 2026) dan menggantikan setiap versi sebelumnya.
 
 ### 2. Definisi
 
@@ -396,7 +396,7 @@ Mekanismenya sebagai berikut:
 - **Akun diblokir** — pemblokiran permanen akibat pelanggaran berat; saldo Dompet menjadi subjek tinjauan Tim Papan Kerja sebelum dapat dicairkan.
 
 Saat Akun ditangguhkan atau diblokir: Tugas terbuka milik Akun tersebut yang belum memiliki Pekerja dibatalkan dan nilai Tugasnya dikembalikan ke Dompet; lamaran yang masih menunggu ditutup; sedangkan Tugas yang sudah berjalan tetap berlanjut dan dapat diselesaikan, termasuk melalui chat Tugas tersebut. Pihak lain dalam Tugas yang sedang berjalan akan diberi tahu bahwa akun pihak tersebut sedang dibatasi.
-- **Menunggu penghapusan** — Akun yang diajukan untuk penghapusan paksa oleh Papan Kerja dengan masa tenggang sekitar 30 hari (dapat dipersingkat oleh Tim Papan Kerja); Pengguna diberi tahu melalui notifikasi, dan selama masa ini Akun tidak dapat digunakan. Setelah masa tenggang berakhir, saldo Dompet dicairkan ke akun pencairan utama Pengguna yang valid dan aktif, dikurangi biaya penarikan (Pasal 8.3), lalu Akun dihapus. Saldo Dompet hangus dan tidak dicairkan apabila tidak ada akun pencairan utama yang valid dan aktif, saldo kosong atau lebih kecil dari biaya penarikan, Tim Papan Kerja memutuskan demikian karena pelanggaran berat (misalnya penipuan), atau mitra pemroses pembayaran menolak pencairan secara pasti. Apabila pencairan yang sudah diproses kemudian gagal, penanganannya dilakukan oleh Tim Papan Kerja. Saat penghapusan paksa diajukan, seluruh Tugas Akun tersebut yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja (termasuk yang masih dibuka, sedang berjalan, menunggu konfirmasi, atau dalam keberatan, negosiasi, maupun sengketa), langsung dibatalkan: nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas, Pekerja yang sudah diterima dilepas tanpa strike dan tanpa pembayaran, dan sengketa yang masih terbuka ditutup tanpa keputusan.
+- **Menunggu penghapusan** — Akun yang diajukan untuk penghapusan paksa oleh Papan Kerja dengan masa tenggang sekitar 30 hari (dapat dipersingkat oleh Tim Papan Kerja); Pengguna diberi tahu melalui notifikasi, dan selama masa ini Akun tidak dapat digunakan. Setelah masa tenggang berakhir, saldo Dompet dicairkan ke akun pencairan utama Pengguna yang valid dan aktif, dikurangi biaya penarikan (Pasal 8.3), lalu Akun dihapus. Saldo Dompet hangus dan tidak dicairkan apabila tidak ada akun pencairan utama yang valid dan aktif, saldo kosong atau di bawah batas minimum penarikan (Rp 15.000), Tim Papan Kerja memutuskan demikian karena pelanggaran berat (misalnya penipuan), atau mitra pemroses pembayaran menolak pencairan secara pasti. Apabila pencairan yang sudah diproses kemudian gagal, penanganannya dilakukan oleh Tim Papan Kerja. Saat penghapusan paksa diajukan, seluruh Tugas Akun tersebut yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja (termasuk yang masih dibuka, sedang berjalan, menunggu konfirmasi, atau dalam keberatan, negosiasi, maupun sengketa), langsung dibatalkan: nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas, Pekerja yang sudah diterima dilepas tanpa strike dan tanpa pembayaran, dan sengketa yang masih terbuka ditutup tanpa keputusan.
 
 #### 12.3. Banding
 
@@ -568,7 +568,7 @@ By registering, accessing, or using the App, you confirm that:
 
 **If you do not agree to these Terms, do not register or use the App.**
 
-These Terms are effective from **29 November 2026** (last updated: 29 November 2026) and supersede all prior versions.
+These Terms are effective from **30 November 2026** (last updated: 30 November 2026) and supersede all prior versions.
 
 ### 2. Definitions
 
