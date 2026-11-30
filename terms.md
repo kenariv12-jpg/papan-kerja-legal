@@ -325,9 +325,9 @@ Papan Kerja berhak menghapus Konten Pengguna yang melanggar S&K tanpa pemberitah
 
 | Tingkat | Contoh kasus | SLA tinjauan oleh Tim Papan Kerja |
 |---|---|---|
-| Kritis | Konten ilegal (pornografi anak, kekerasan ekstrim, ancaman kekerasan langsung), penipuan keuangan aktif | Maksimal 2 jam kerja sejak laporan |
-| Tinggi | Pelecehan, ujaran kebencian, doxxing, manipulasi rating sistematis | Maksimal 12 jam kerja |
-| Standar | Spam, bahasa kasar, pelanggaran ringan S&K | Maksimal 24 jam kerja |
+| Kritis | Konten ilegal (pornografi anak, kekerasan ekstrim, ancaman kekerasan langsung), penipuan keuangan aktif | Maksimal 7 hari kerja sejak laporan |
+| Tinggi | Pelecehan, ujaran kebencian, doxxing, manipulasi rating sistematis | Maksimal 7 hari kerja sejak laporan |
+| Standar | Spam, bahasa kasar, pelanggaran ringan S&K | Maksimal 7 hari kerja sejak laporan |
 
 Tim Papan Kerja akan mengambil salah satu tindakan berikut tergantung temuan: penghapusan postingan Tugas atau rating, peringatan tertulis kepada pelaku, penangguhan sementara Akun, atau pemblokiran permanen Akun. Pengguna yang dilaporkan diberi tahu bila menerima peringatan, penangguhan, atau pemblokiran. Demi privasi para pihak, Pelapor tidak menerima pemberitahuan tentang hasil tinjauan.
 
