@@ -226,10 +226,12 @@ Apabila Pengguna tetap melakukan transaksi di luar Aplikasi, maka:
 #### 9.1. Alur Standar
 
 1. Pemberi Tugas memposting Tugas → biaya Tugas masuk ke escrow.
-2. Pekerja melamar; Pemberi Tugas memilih satu Pekerja → lamaran Pekerja diterima dan Tugas berstatus "Sedang Dikerjakan".
+2. Pekerja melamar; Pemberi Tugas memilih satu atau beberapa pelamar. Pekerja yang dipilih diberi tahu melalui Aplikasi dan dapat menerima atau menolak. Pekerja terpilih pertama yang menekan "Terima Tugas" diterima untuk Tugas tersebut → Tugas berstatus "Sedang Dikerjakan", tenggat pengerjaan mulai dihitung sejak saat itu, dan lamaran pelamar lainnya otomatis ditolak.
 3. Pekerja melaksanakan Tugas → mengunggah bukti pekerjaan via Aplikasi.
 4. Pemberi Tugas memiliki waktu 24 jam untuk menekan "Selesai" atau "Ajukan Keberatan" sejak bukti diunggah. Jika tidak ada tindakan, sistem akan secara otomatis melepas escrow ke Pekerja (pengakuan implisit selesai).
 5. Setelah escrow dirilis, Pekerja menerima 90% nilai Tugas dan Papan Kerja menerima 10% Biaya Platform (atau sesuai persentase Biaya Platform yang berlaku untuk Tugas tersebut, lihat Pasal 8.1).
+
+**Pemilihan dan penerimaan Pekerja.** Memilih pelamar belum berarti mempekerjakannya: Tugas baru dimulai ketika Pekerja yang dipilih menerimanya di Aplikasi. Tidak ada batas waktu bagi Pekerja untuk menerima. Pilihan tetap berlaku sampai Pekerja menerima atau menolak, lamarannya berakhir, atau Tugas dibatalkan, kedaluwarsa, atau sudah diterima oleh Pekerja lain. Pemberi Tugas tidak dapat menarik kembali pilihannya dan tidak dapat menolak pelamar yang sudah dipilih; pelamar yang sudah dipilih tetap dihitung dalam batas 5 (lima) pelamar pada Tugas tersebut sampai ia menerima atau menolak. Pekerja yang menolak atau tidak menanggapi pilihan tidak dikenai strike maupun sanksi lain. Setelah Pekerja menerima, seluruh ketentuan pembatalan dan strike dalam S&K ini berlaku seperti biasa bagi kedua pihak, kapan pun penerimaan itu terjadi. Apabila salah satu pihak masih menggunakan versi Aplikasi yang lebih lama, pelamar yang dipilih langsung diterima tanpa langkah penerimaan ini.
 
 #### 9.2. Keberatan dan Negosiasi
 
