@@ -323,13 +323,7 @@ Papan Kerja berhak menghapus Konten Pengguna yang melanggar S&K tanpa pemberitah
 
 **Salinan bukti**. Saat laporan dikirim, Aplikasi menyimpan salinan bukti bersama laporan untuk ditinjau Tim Papan Kerja: untuk laporan chat, hingga 100 pesan terakhir beserta fotonya (hanya apabila pelapor adalah peserta chat tersebut); untuk laporan Tugas, judul, deskripsi, dan foto Tugas; untuk laporan profil, nama dan tautan foto profil saat laporan dikirim (foto profil tidak disalin, sehingga dapat tidak tersedia lagi apabila Pengguna yang dilaporkan menggantinya). Dengan melaporkan suatu chat, Anda memahami bahwa Tim Papan Kerja akan membaca percakapan tersebut.
 
-**Tingkat keparahan dan SLA tinjauan**.
-
-| Tingkat | Contoh kasus | SLA tinjauan oleh Tim Papan Kerja |
-|---|---|---|
-| Kritis | Konten ilegal (pornografi anak, kekerasan ekstrim, ancaman kekerasan langsung), penipuan keuangan aktif | Maksimal 7 hari kerja sejak laporan |
-| Tinggi | Pelecehan, ujaran kebencian, doxxing, manipulasi rating sistematis | Maksimal 7 hari kerja sejak laporan |
-| Standar | Spam, bahasa kasar, pelanggaran ringan S&K | Maksimal 7 hari kerja sejak laporan |
+**Waktu tinjauan**. Tim Papan Kerja meninjau setiap laporan paling lambat 7 (tujuh) hari kerja sejak laporan diterima.
 
 Tim Papan Kerja akan mengambil salah satu tindakan berikut tergantung temuan: penghapusan postingan Tugas atau rating, peringatan tertulis kepada pelaku, penangguhan sementara Akun, atau pemblokiran permanen Akun. Pengguna yang dilaporkan diberi tahu bila menerima peringatan, penangguhan, atau pemblokiran. Demi privasi para pihak, Pelapor tidak menerima pemberitahuan tentang hasil tinjauan.
 
