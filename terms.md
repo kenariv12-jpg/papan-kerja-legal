@@ -15,7 +15,7 @@ Dengan mendaftarkan akun, mengakses, atau menggunakan Aplikasi, Anda menyatakan:
 
 **Jika Anda tidak menyetujui S&K ini, jangan mendaftar atau menggunakan Aplikasi.**
 
-S&K ini berlaku efektif sejak **30 November 2026** (pembaruan terakhir: 30 November 2026) dan menggantikan setiap versi sebelumnya.
+S&K ini berlaku efektif sejak **1 Desember 2026** (pembaruan terakhir: 1 Desember 2026) dan menggantikan setiap versi sebelumnya.
 
 ### 2. Definisi
 
@@ -564,7 +564,7 @@ By registering, accessing, or using the App, you confirm that:
 
 **If you do not agree to these Terms, do not register or use the App.**
 
-These Terms are effective from **30 November 2026** (last updated: 30 November 2026) and supersede all prior versions.
+These Terms are effective from **1 December 2026** (last updated: 1 December 2026) and supersede all prior versions.
 
 ### 2. Definitions
 
