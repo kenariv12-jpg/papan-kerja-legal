@@ -26,7 +26,7 @@ S&K ini berlaku efektif sejak **1 Desember 2026** (pembaruan terakhir: 1 Desembe
 | **Pemberi Tugas (PT)** | Pengguna yang memposting Tugas di Aplikasi dan membayar Pekerja untuk pelaksanaannya |
 | **Pekerja** | Pengguna yang melamar untuk dan/atau melaksanakan Tugas dari Pemberi Tugas |
 | **Tugas** | Pekerjaan freelance atau tugas harian yang diposting oleh Pemberi Tugas di Aplikasi |
-| **Biaya Platform** | Biaya yang dipungut Papan Kerja dari setiap Tugas yang diselesaikan, sebesar 10% (sepuluh persen) dari nilai Tugas, kecuali ditetapkan lain untuk Tugas tertentu sesuai Pasal 8.1 |
+| **Biaya Platform** | Biaya yang dipungut Papan Kerja dari setiap Tugas yang diselesaikan, sebagaimana diatur dalam Pasal 8.1 |
 | **Dompet Aplikasi** | Saldo virtual milik Pengguna di Aplikasi, yang dikelola melalui mitra pemroses pembayaran Durianpay |
 | **Escrow** | Pemegangan sementara dana pembayaran Tugas oleh Papan Kerja (melalui Durianpay) sampai Tugas diselesaikan |
 | **Durianpay** | Penyedia Jasa Pembayaran (PJP) berlisensi Bank Indonesia (dioperasikan oleh PT Durian Pay Indonesia) yang memproses pembayaran di Aplikasi |
@@ -50,7 +50,7 @@ Untuk melamar dan mengerjakan Tugas sebagai Pekerja, Anda wajib melakukan verifi
 - Mengkonfirmasi usia dan identitas Pekerja;
 - Mencegah penipuan dan penyalahgunaan platform.
 
-Foto KTP dan selfie dapat diunggah hingga 3 (tiga) kali. Apabila pengajuan ditolak sebanyak 3 kali, hubungi Tim Papan Kerja melalui menu Bantuan agar kesempatan mengunggah dapat dibuka kembali.
+Foto KTP dan selfie dapat diunggah hingga 3 (tiga) kali. Apabila pengajuan ditolak sebanyak 3 kali, hubungi Tim Papan Kerja.
 
 Selain KTP terverifikasi, untuk dapat melamar Tugas Pekerja juga wajib memasang foto profil dan memiliki akun pencairan (rekening bank atau e-wallet) yang aktif di Aplikasi.
 
@@ -131,7 +131,7 @@ Sebagai Pekerja, Anda wajib:
 7. **Mematuhi peraturan keselamatan kerja** dan menggunakan peralatan pelindung diri yang sesuai untuk Tugas berisiko fisik.
 8. **Tidak membatalkan Tugas yang telah diterima tanpa alasan yang sah** — pembatalan akan memicu strike sesuai sistem di Pasal 12.
 
-**Lamaran ganda.** Pekerja dapat melamar beberapa Tugas secara bersamaan untuk meningkatkan peluang diterima, dengan paling banyak 10 (sepuluh) lamaran yang menunggu keputusan pada saat yang sama. Setiap Tugas dapat memiliki paling banyak 5 (lima) pelamar yang menunggu keputusan pada saat yang sama. Begitu Anda diterima pada sebanyak batas "Tugas Bersamaan" yang berlaku bagi Rangking Anda (lihat Pasal 10.2), sistem secara otomatis menarik seluruh lamaran Anda yang masih berstatus tertunda pada Tugas lain agar Anda dapat fokus menyelesaikan Tugas yang sudah diterima. Pemberi Tugas akan melihat jumlah pelamar pada Tugas mereka diperbarui secara otomatis.
+**Lamaran ganda.** Pekerja dapat melamar beberapa Tugas secara bersamaan. Aplikasi membatasi jumlah lamaran yang dapat menunggu keputusan pada saat yang sama dan jumlah pelamar pada setiap Tugas.
 
 ### 7. Tindakan Terlarang
 
@@ -159,13 +159,13 @@ Pelanggaran Pasal 7 dapat berakibat pada penangguhan langsung, pemblokiran perma
 
 #### 8.1. Biaya Platform
 
-Papan Kerja memungut **Biaya Platform sebesar 10% (sepuluh persen)** dari nilai setiap Tugas yang berhasil diselesaikan. Biaya Platform dipotong otomatis dari nilai Tugas di escrow sebelum dana dirilis ke Pekerja. Tim Papan Kerja dapat menetapkan persentase Biaya Platform yang berbeda untuk Tugas tertentu, antara 0% dan 50%, sebelum Tugas tersebut diselesaikan. Persentase yang berbeda tersebut hanya berlaku apabila seluruh nilai Tugas dirilis ke Pekerja, yaitu saat Tugas diselesaikan (Pasal 9.1 dan 9.2) atau saat sengketa diputuskan Penuh ke Pekerja (Pasal 9.5). Setiap pembagian dana, baik yang disepakati para pihak dalam negosiasi (Pasal 9.2 sampai 9.4) maupun yang diputuskan Tim Papan Kerja (Pembagian 50/50 atau Pembagian khusus, Pasal 9.5), selalu dipotong Biaya Platform sebesar 10% dari bagian Pekerja, tanpa memperhatikan persentase yang berbeda tersebut.
+Papan Kerja memungut **Biaya Platform sebesar 10% (sepuluh persen)** dari nilai setiap Tugas yang berhasil diselesaikan. Biaya Platform dipotong otomatis dari nilai Tugas di escrow sebelum dana dirilis ke Pekerja. Tim Papan Kerja dapat menetapkan persentase Biaya Platform yang berbeda untuk Tugas tertentu, antara 0% dan 50%. Persentase yang berbeda tersebut hanya berlaku apabila seluruh nilai Tugas dirilis ke Pekerja, yaitu saat Tugas diselesaikan (Pasal 9.1 dan 9.2) atau saat sengketa diputuskan Penuh ke Pekerja (Pasal 9.5); pada setiap pembagian dana, baik yang disepakati para pihak (Pasal 9.2 sampai 9.4) maupun yang diputuskan Tim Papan Kerja (Pasal 9.5), Biaya Platform sebesar 10% dipotong dari bagian Pekerja.
 
 **Biaya Layanan Posting.** Saat memposting Tugas, Pemberi Tugas membayar Biaya Layanan Posting di luar nilai Tugas:
 - **Rp 2.000** apabila dibayar dari saldo Dompet;
-- apabila dibayar langsung (bank, e-wallet, atau QRIS), biayanya bertingkat sesuai nilai Tugas: Rp 5.000 untuk nilai Rp 35.000 sampai Rp 250.000; Rp 10.000 untuk nilai di atas Rp 250.000 sampai Rp 500.000; Rp 20.000 untuk nilai di atas Rp 500.000 sampai Rp 1.000.000; dan selanjutnya bertambah Rp 10.000 untuk setiap kenaikan nilai Rp 500.000.
+- apabila dibayar langsung melalui metode pembayaran yang tersedia di Aplikasi, biayanya bertingkat sesuai nilai Tugas: Rp 5.000 untuk nilai Rp 35.000 sampai Rp 250.000; Rp 10.000 untuk nilai di atas Rp 250.000 sampai Rp 500.000; Rp 20.000 untuk nilai di atas Rp 500.000 sampai Rp 1.000.000; dan selanjutnya bertambah Rp 10.000 untuk setiap kenaikan nilai Rp 500.000.
 
-Biaya Layanan Posting tidak dikembalikan apabila Tugas dibatalkan, kapan pun pembatalan dilakukan, baik Tugas tersebut dibayar dari saldo Dompet maupun dibayar langsung (bank, e-wallet, atau QRIS).
+Biaya Layanan Posting tidak dikembalikan apabila Tugas dibatalkan, kapan pun pembatalan dilakukan, baik Tugas tersebut dibayar dari saldo Dompet maupun dibayar langsung.
 
 **Pembatalan sebelum ada Pekerja dan Tugas kedaluwarsa.** Pemberi Tugas dapat membatalkan Tugas yang belum memiliki Pekerja yang diterima tanpa strike pembatalan. Apabila Tugas dibatalkan sebelum ada Pekerja yang diterima, atau masa tayang Tugas berakhir tanpa ada Pekerja yang diterima (kedaluwarsa), seluruh nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas. Biaya Layanan Posting dan Biaya Tugas Mendesak tidak dikembalikan.
 
@@ -181,24 +181,23 @@ Apabila Tugas yang sama dibayar langsung, Biaya Layanan Posting-nya Rp 5.000, se
 
 **Biaya Tugas Mendesak.** Pemberi Tugas yang menandai Tugas sebagai "Mendesak" dikenakan biaya tambahan sebesar **Rp 15.000** per Tugas, di luar Biaya Platform dan Biaya Layanan Posting, yang dibayarkan saat memposting Tugas. Biaya Tugas Mendesak tidak dikembalikan apabila Tugas dibatalkan; satu-satunya pengecualian adalah pembayaran yang masuk setelah pembayaran langsung dibatalkan, sebagaimana diatur di bawah ini.
 
-**Pembayaran langsung yang dibatalkan.** Apabila Pemberi Tugas membatalkan pembayaran langsung tetapi pembayaran tetap diselesaikan pada halaman pembayaran yang masih terbuka, Tugas tidak dibuat. Dana yang masuk dikreditkan ke Dompet Pemberi Tugas seperti top-up: nilai Tugas dan Biaya Tugas Mendesak (bila ada) dikreditkan, sedangkan Biaya Layanan Posting untuk pembayaran langsung tidak dikembalikan. Pemberi Tugas diberi tahu melalui notifikasi. Layar posting Tugas menampilkan peringatan mengenai hal ini.
+**Pembayaran langsung yang dibatalkan.** Apabila Pemberi Tugas membatalkan pembayaran langsung tetapi pembayaran tetap diselesaikan pada halaman pembayaran yang masih terbuka, Tugas tidak dibuat. Dana yang masuk dikreditkan ke Dompet Pemberi Tugas seperti top-up: nilai Tugas dan Biaya Tugas Mendesak (bila ada) dikreditkan, sedangkan Biaya Layanan Posting untuk pembayaran langsung tidak dikembalikan. Pemberi Tugas diberi tahu melalui notifikasi.
 
 #### 8.2. Top-up Dompet
 
-Pengguna dapat melakukan top-up Dompet melalui metode pembayaran yang tersedia di halaman pembayaran Durianpay, yaitu QRIS, transfer bank melalui Virtual Account, dan e-wallet. Saldo Dompet dapat digunakan untuk membayar Tugas atau dicairkan ke rekening bank atau e-wallet.
+Pengguna dapat melakukan top-up Dompet melalui metode pembayaran yang tersedia di Aplikasi. Saldo Dompet dapat digunakan untuk membayar Tugas atau dicairkan ke rekening bank atau e-wallet.
 
 **Biaya Layanan Top-up.** Setiap top-up dikenakan Biaya Layanan Top-up yang dibayar di luar jumlah yang masuk ke Dompet, dengan tingkatan yang sama seperti Biaya Layanan Posting untuk pembayaran langsung (Pasal 8.1), dihitung dari jumlah top-up. Contoh: top-up Rp 100.000 dikenakan Biaya Layanan Top-up Rp 5.000, sehingga Anda membayar Rp 105.000 dan saldo Dompet bertambah Rp 100.000. Jumlah top-up paling sedikit Rp 35.000 dan paling banyak Rp 10.000.000 per transaksi.
 
 #### 8.3. Penarikan Dana (Withdrawal)
 
-Pekerja dan Pemberi Tugas dapat menarik saldo Dompet ke rekening bank atau akun e-wallet (GoPay/OVO/DANA) yang terdaftar di Aplikasi atas nama Anda sendiri, dengan ketentuan:
+Pekerja dan Pemberi Tugas dapat menarik saldo Dompet ke rekening bank atau akun e-wallet yang terdaftar di Aplikasi atas nama Anda sendiri, dengan ketentuan:
 - **Minimum penarikan**: Rp 15.000 per transaksi.
 - **Biaya penarikan**: Rp 5.000 flat untuk semua jumlah penarikan.
 - **Batas penarikan per transaksi**: Rp 15.000.000.
 - **Batas penarikan harian**: Rp 30.000.000 per pengguna per hari kalender WIB.
-- **Saldo dana pencairan Papan Kerja**: Permintaan penarikan Anda tidak diblokir oleh kondisi saldo dana pencairan Papan Kerja. Jika dana pencairan tidak mencukupi, mitra pemroses pembayaran akan menolak transfer tersebut dan permintaan Anda diperlakukan seperti penarikan gagal lain: dana kembali ke saldo dompet Anda dan Anda dapat mencoba lagi.
-- **Periode pemrosesan**: Estimasi 1–3 hari kerja setelah permintaan penarikan, dapat lebih lama pada akhir pekan atau hari libur, tergantung jam operasional bank atau e-wallet tujuan.
-- **Data rekening**: Gunakan rekening (bank maupun e-wallet) atas nama Anda sendiri dan pastikan datanya benar. Bila layanan verifikasi rekening dari mitra pemroses pembayaran (Durianpay) tersedia, rekening diverifikasi saat pendaftaran rekening; bila tidak tersedia, rekening disimpan tanpa verifikasi otomatis. Verifikasi nama otomatis saat ini hanya berlaku untuk rekening bank; akun e-wallet disimpan tanpa verifikasi otomatis. Apabila bank atau e-wallet tujuan menolak transfer karena data rekening tidak sesuai, transfer gagal, dana kembali ke saldo Dompet Anda, dan rekening ditandai tidak valid sampai Anda memperbaikinya.
+- **Periode pemrosesan**: Waktu pemrosesan bergantung pada bank atau e-wallet tujuan dan dapat lebih lama pada akhir pekan atau hari libur.
+- **Data rekening**: Gunakan rekening (bank maupun e-wallet) atas nama Anda sendiri dan pastikan datanya benar. Apabila bank atau e-wallet tujuan menolak transfer, transfer gagal dan dana kembali ke saldo Dompet Anda.
 - **Pengembalian oleh bank atau e-wallet**: Apabila bank atau e-wallet tujuan mengembalikan penarikan yang sebelumnya tercatat berhasil, seluruh jumlah penarikan, termasuk biaya penarikan, dikembalikan ke saldo Dompet Anda dan Anda diberi tahu melalui notifikasi. Tidak ada dana yang dikreditkan apabila Akun sudah tidak ada.
 
 Papan Kerja berhak menahan atau menolak permintaan penarikan yang ditemukan terkait dengan dugaan penipuan, pencucian uang, atau pelanggaran S&K.
@@ -229,36 +228,36 @@ Apabila Pengguna tetap melakukan transaksi di luar Aplikasi, maka:
 2. Pekerja melamar; Pemberi Tugas memilih satu atau beberapa pelamar. Pekerja yang dipilih diberi tahu melalui Aplikasi dan dapat menerima atau menolak. Pekerja terpilih pertama yang menekan "Terima Tugas" diterima untuk Tugas tersebut → Tugas berstatus "Sedang Dikerjakan", tenggat pengerjaan mulai dihitung sejak saat itu, dan lamaran pelamar lainnya otomatis ditolak.
 3. Pekerja melaksanakan Tugas → mengunggah bukti pekerjaan via Aplikasi.
 4. Pemberi Tugas memiliki waktu 24 jam untuk menekan "Selesai" atau "Ajukan Keberatan" sejak bukti diunggah. Jika tidak ada tindakan, sistem akan secara otomatis melepas escrow ke Pekerja (pengakuan implisit selesai).
-5. Setelah escrow dirilis, Pekerja menerima 90% nilai Tugas dan Papan Kerja menerima 10% Biaya Platform (atau sesuai persentase Biaya Platform yang berlaku untuk Tugas tersebut, lihat Pasal 8.1).
+5. Setelah escrow dirilis, Pekerja menerima nilai Tugas dikurangi Biaya Platform (Pasal 8.1).
 
-**Pemilihan dan penerimaan Pekerja.** Memilih pelamar belum berarti mempekerjakannya: Tugas baru dimulai ketika Pekerja yang dipilih menerimanya di Aplikasi. Tidak ada batas waktu bagi Pekerja untuk menerima. Pilihan tetap berlaku sampai Pekerja menerima atau menolak, lamarannya berakhir, atau Tugas dibatalkan, kedaluwarsa, atau sudah diterima oleh Pekerja lain. Pemberi Tugas tidak dapat menarik kembali pilihannya dan tidak dapat menolak pelamar yang sudah dipilih; pelamar yang sudah dipilih tetap dihitung dalam batas 5 (lima) pelamar pada Tugas tersebut sampai ia menerima atau menolak. Pekerja yang menolak atau tidak menanggapi pilihan tidak dikenai strike maupun sanksi lain. Setelah Pekerja menerima, seluruh ketentuan pembatalan dan strike dalam S&K ini berlaku seperti biasa bagi kedua pihak, kapan pun penerimaan itu terjadi. Apabila salah satu pihak masih menggunakan versi Aplikasi yang lebih lama, pelamar yang dipilih langsung diterima tanpa langkah penerimaan ini.
+**Pemilihan dan penerimaan Pekerja.** Memilih pelamar belum berarti mempekerjakannya: Tugas baru dimulai ketika Pekerja yang dipilih menerimanya di Aplikasi. Tidak ada batas waktu bagi Pekerja untuk menerima. Pilihan tetap berlaku sampai Pekerja menerima atau menolak, lamarannya berakhir, atau Tugas dibatalkan, kedaluwarsa, atau sudah diterima oleh Pekerja lain. Pemberi Tugas tidak dapat menarik kembali pilihannya dan tidak dapat menolak pelamar yang sudah dipilih; pelamar yang sudah dipilih tetap dihitung dalam batas jumlah pelamar pada Tugas tersebut sampai ia menerima atau menolak. Pekerja yang menolak atau tidak menanggapi pilihan tidak dikenai strike maupun sanksi lain. Setelah Pekerja menerima, seluruh ketentuan pembatalan dan strike dalam S&K ini berlaku seperti biasa bagi kedua pihak, kapan pun penerimaan itu terjadi. Apabila salah satu pihak masih menggunakan versi Aplikasi yang lebih lama, pelamar yang dipilih langsung diterima tanpa langkah penerimaan ini.
 
 #### 9.2. Keberatan dan Negosiasi
 
-Jika Pemberi Tugas mengajukan keberatan dalam waktu 24 jam:
-- Tugas berstatus "Keberatan - negosiasi 24 jam" dengan jendela waktu 24 jam.
+Jika Pemberi Tugas mengajukan keberatan dalam jangka waktu sebagaimana Pasal 9.1 angka 4:
+- Tugas masuk ke jendela negosiasi selama 24 jam.
 - Kedua belah pihak dapat mengajukan dan menerima usulan pembagian (negotiated split), atau salah satu pihak dapat mengajukan sengketa formal ("dispute").
-- Jika 24 jam berlalu tanpa kesepakatan dan tanpa pengajuan sengketa, sistem akan otomatis merilis escrow ke Pekerja (default pro-pekerja).
+- Jika jendela negosiasi tersebut berakhir tanpa kesepakatan dan tanpa pengajuan sengketa, sistem akan otomatis merilis escrow ke Pekerja (default pro-pekerja).
 
 #### 9.3. Negosiasi Pasca Tenggat Waktu
 
-Jika Pekerja tidak mengunggah bukti hingga tenggat waktu Tugas, Tugas akan masuk ke jendela negosiasi pasca-tenggat selama 3 (tiga) jam. Setelah tenggat terlewati, Pekerja tidak dapat lagi mengirim bukti pertama. Setelah tenggat terlewati, tombol "Batalkan Tugas" tidak lagi tersedia bagi Pemberi Tugas; negosiasi pasca-tenggat ini dibuka otomatis dalam beberapa menit (bukan pembatalan oleh Pemberi Tugas sebagaimana Pasal 9.4), sehingga Pemberi Tugas tidak menerima strike pembatalan.
+Jika Pekerja tidak mengunggah bukti hingga tenggat waktu Tugas, Tugas akan masuk ke jendela negosiasi pasca-tenggat selama 3 (tiga) jam. Setelah tenggat terlewati, Pekerja tidak dapat lagi mengirim bukti pertama. Negosiasi pasca-tenggat ini dibuka secara otomatis dan bukan merupakan pembatalan oleh Pemberi Tugas sebagaimana Pasal 9.4, sehingga Pemberi Tugas tidak menerima strike pembatalan.
 
-Jika jendela 3 jam berakhir tanpa kesepakatan dan tanpa pengajuan sengketa, nilai Tugas di escrow dikembalikan penuh ke Dompet Pemberi Tugas dan Pekerja menerima strike pembatalan (Pasal 12.1). Pemberi Tugas juga dapat memberi rating bintang kepada Pekerja atas Tugas tersebut (Pasal 10.1).
+Jika jendela pasca-tenggat tersebut berakhir tanpa kesepakatan dan tanpa pengajuan sengketa, nilai Tugas di escrow dikembalikan penuh ke Dompet Pemberi Tugas dan Pekerja menerima strike pembatalan (Pasal 12.1). Pemberi Tugas juga dapat memberi rating bintang kepada Pekerja atas Tugas tersebut (Pasal 10.1).
 
 #### 9.4. Pembatalan oleh Pemberi Tugas
 
-Pemberi Tugas yang membatalkan Tugas setelah lamaran diterima (sebelum tenggat waktu Tugas terlewati) akan memicu jendela negosiasi 24 jam, di mana kedua pihak dapat menyepakati pembagian dana atau mengajukan sengketa. Jika 24 jam berlalu tanpa kesepakatan dan tanpa pengajuan sengketa, nilai Tugas di escrow dikembalikan penuh ke Dompet Pemberi Tugas (Biaya Layanan Posting dan Biaya Tugas Mendesak tidak dikembalikan), Pekerja tidak menerima pembayaran, dan Pemberi Tugas menerima strike pembatalan sesuai Pasal 12.1.
+Pemberi Tugas yang membatalkan Tugas setelah lamaran diterima (sebelum tenggat waktu Tugas terlewati) akan memicu jendela negosiasi 24 jam, di mana kedua pihak dapat menyepakati pembagian dana atau mengajukan sengketa. Jika jendela negosiasi tersebut berakhir tanpa kesepakatan dan tanpa pengajuan sengketa, nilai Tugas di escrow dikembalikan penuh ke Dompet Pemberi Tugas (Biaya Layanan Posting dan Biaya Tugas Mendesak tidak dikembalikan), Pekerja tidak menerima pembayaran, dan Pemberi Tugas menerima strike pembatalan sesuai Pasal 12.1.
 
-Apabila kedua pihak menyepakati pembagian dana dalam jendela tersebut, Biaya Platform sebesar 10% dipotong dari bagian Pekerja (Pasal 8.1) dan kedua pihak dapat saling memberi rating (Pasal 10.1). Apabila kedua pihak menyepakati bahwa Pekerja menerima Rp 0, Tugas berakhir sebagai pembatalan oleh Pemberi Tugas: nilai Tugas di escrow dikembalikan penuh ke Dompet Pemberi Tugas (Biaya Layanan Posting dan Biaya Tugas Mendesak tidak dikembalikan), tanpa strike pembatalan, dan tidak ada pihak yang dapat memberi rating atas Tugas tersebut.
+Apabila kedua pihak menyepakati pembagian dana dalam jendela tersebut, Biaya Platform dipotong dari bagian Pekerja (Pasal 8.1) dan kedua pihak dapat saling memberi rating (Pasal 10.1). Apabila kedua pihak menyepakati bahwa Pekerja menerima Rp 0, Tugas berakhir sebagai pembatalan oleh Pemberi Tugas: nilai Tugas di escrow dikembalikan penuh ke Dompet Pemberi Tugas (Biaya Layanan Posting dan Biaya Tugas Mendesak tidak dikembalikan), tanpa strike pembatalan, dan tidak ada pihak yang dapat memberi rating atas Tugas tersebut.
 
 #### 9.5. Penyelesaian Sengketa oleh Tim Papan Kerja
 
 Jika salah satu pihak menekan "Ajukan Sengketa ke Tim Papan Kerja" (status Tugas menjadi "Menunggu peninjauan"), Tim Papan Kerja akan meninjau dan memutuskan salah satu dari empat pilihan:
 - (a) **Penuh ke Pekerja** — dengan Biaya Platform tetap berlaku;
 - (b) **Penuh ke Pemberi Tugas** — pengembalian nilai Tugas secara penuh;
-- (c) **Pembagian 50/50** — Biaya Platform sebesar 10% dipotong dari bagian Pekerja;
-- (d) **Pembagian khusus** — porsi yang ditentukan oleh Tim Papan Kerja berdasarkan kelayakan; Biaya Platform sebesar 10% dipotong dari bagian Pekerja. Pembagian khusus yang memberikan seluruh nilai Tugas kepada Pekerja diperlakukan sebagai pilihan (a), dan yang memberikan Rp 0 kepada Pekerja diperlakukan sebagai pilihan (b).
+- (c) **Pembagian 50/50** — Biaya Platform dipotong dari bagian Pekerja (Pasal 8.1);
+- (d) **Pembagian khusus** — porsi yang ditentukan oleh Tim Papan Kerja berdasarkan kelayakan; Biaya Platform dipotong dari bagian Pekerja (Pasal 8.1). Pembagian khusus yang memberikan seluruh nilai Tugas kepada Pekerja diperlakukan sebagai pilihan (a), dan yang memberikan Rp 0 kepada Pekerja diperlakukan sebagai pilihan (b).
 
 Untuk sengketa yang berasal dari pembatalan oleh Pemberi Tugas (Pasal 9.4), Tim Papan Kerja juga memutuskan, bersama salah satu pilihan di atas, apakah Pemberi Tugas menerima strike pembatalan (Pasal 12.1). Untuk sengketa yang berasal dari jendela negosiasi pasca-tenggat (Pasal 9.3), Tim Papan Kerja juga memutuskan apakah Pekerja menerima strike pembatalan (Pasal 12.1); bila sengketa tersebut diputuskan Penuh ke Pemberi Tugas, Pemberi Tugas dapat memberi rating kepada Pekerja atas Tugas tersebut (Pasal 10.1). Untuk sengketa lainnya, keputusan sengketa tidak memberikan strike kepada pihak mana pun.
 
@@ -266,7 +265,7 @@ Keputusan Tim Papan Kerja bersifat final dan mengikat untuk tujuan internal Apli
 
 #### 9.6. Mode Pemeliharaan
 
-Selama Aplikasi dalam mode pemeliharaan, seluruh hitungan waktu Tugas (masa tayang Tugas, tenggat pengerjaan, jendela konfirmasi 24 jam, jendela keberatan dan negosiasi 24 jam, serta jendela pasca-tenggat 3 jam) dihentikan sementara, dan lamanya pemeliharaan ditambahkan kembali ke setiap hitungan waktu tersebut setelah pemeliharaan selesai.
+Selama Aplikasi dalam mode pemeliharaan, seluruh hitungan waktu Tugas (masa tayang Tugas, tenggat pengerjaan, jendela konfirmasi, jendela keberatan dan negosiasi, serta jendela pasca-tenggat sebagaimana Pasal 8.1 dan Pasal 9.1 sampai 9.4) dihentikan sementara, dan lamanya pemeliharaan ditambahkan kembali ke setiap hitungan waktu tersebut setelah pemeliharaan selesai.
 
 ### 10. Sistem Reputasi: Rating dan Rangking
 
@@ -278,12 +277,7 @@ Apabila Pekerja membatalkan Tugas setelah diterima, jendela negosiasi pasca-teng
 
 #### 10.2. Rangking Pekerja
 
-Pekerja memiliki rangking berdasarkan kinerja: **Kayu → Perunggu → Perak → Emas → Platinum**. Rangking mempengaruhi:
-- Biaya Tugas maksimum yang dapat dilamar;
-- Jumlah Tugas aktif yang dapat diambil secara bersamaan;
-- Lencana rangking yang ditampilkan pada profil Pekerja.
-
-Rangking ditentukan dari jumlah Tugas yang diselesaikan dan rata-rata seluruh rating yang diterima sebagai Pekerja, dengan ambang batas per tingkat yang ditentukan Papan Kerja dan dapat diperbarui dari waktu ke waktu.
+Pekerja memiliki rangking yang ditentukan dari jumlah Tugas yang diselesaikan dan rata-rata rating yang diterima sebagai Pekerja. Rangking dapat mempengaruhi, antara lain, nilai Tugas yang dapat dilamar dan jumlah Tugas yang dapat dikerjakan secara bersamaan. Tingkatan, ambang batas, dan pengaruh rangking ditentukan Papan Kerja dan dapat diperbarui dari waktu ke waktu.
 
 #### 10.3. Larangan Manipulasi Rating
 
@@ -299,7 +293,6 @@ Anda tetap memiliki seluruh hak atas Konten Pengguna yang Anda unggah.
 
 Dengan mengunggah Konten Pengguna, Anda memberikan kepada Papan Kerja **lisensi non-eksklusif, bebas royalti, di seluruh dunia, dapat dipindahtangankan, dapat disublisensikan**, untuk menggunakan, menyimpan, mereproduksi, memodifikasi, mendistribusikan, dan menampilkan Konten Pengguna tersebut sebatas yang diperlukan untuk:
 - Mengoperasikan dan menyediakan Aplikasi;
-- Mempromosikan Aplikasi (untuk Konten publik seperti rata-rata rating, dengan menyembunyikan identitas pribadi Anda jika diminta);
 - Mematuhi kewajiban hukum.
 
 Lisensi berakhir saat Konten Pengguna dihapus, kecuali untuk salinan yang wajib dipertahankan untuk audit, kepatuhan hukum, atau yang telah disublisensikan secara wajar sebelum penghapusan.
@@ -319,26 +312,26 @@ Papan Kerja berhak menghapus Konten Pengguna yang melanggar S&K tanpa pemberitah
 
 #### 11.4. Pelaporan dan Moderasi (UGC Moderation)
 
-**Hak melaporkan**. Setiap Pengguna dapat melaporkan chat, profil Pengguna lain, atau postingan Tugas yang dianggap melanggar S&K melalui tombol "Laporkan" pada profil Pengguna, atau ikon bendera (Laporkan) pada layar chat dan detail Tugas. Pelapor memilih alasan laporan dan dapat menambahkan keterangan. Pelaporan tersedia 24 jam sehari, 7 hari seminggu.
+**Hak melaporkan**. Setiap Pengguna dapat melaporkan chat, profil Pengguna lain, atau postingan Tugas yang dianggap melanggar S&K melalui tombol "Laporkan" pada profil Pengguna, atau ikon bendera (Laporkan) pada layar chat dan detail Tugas. Pelapor memilih alasan laporan dan dapat menambahkan keterangan.
 
-**Salinan bukti**. Saat laporan dikirim, Aplikasi menyimpan salinan bukti bersama laporan untuk ditinjau Tim Papan Kerja: untuk laporan chat, hingga 100 pesan terakhir beserta fotonya (hanya apabila pelapor adalah peserta chat tersebut); untuk laporan Tugas, judul, deskripsi, dan foto Tugas; untuk laporan profil, nama dan tautan foto profil saat laporan dikirim (foto profil tidak disalin, sehingga dapat tidak tersedia lagi apabila Pengguna yang dilaporkan menggantinya). Dengan melaporkan suatu chat, Anda memahami bahwa Tim Papan Kerja akan membaca percakapan tersebut.
+**Salinan bukti**. Dengan melaporkan suatu chat, Anda memahami bahwa Tim Papan Kerja dapat membaca salinan konten yang dilaporkan.
 
-**Waktu tinjauan**. Tim Papan Kerja meninjau setiap laporan paling lambat 7 (tujuh) hari kerja sejak laporan diterima.
-
-Tim Papan Kerja akan mengambil salah satu tindakan berikut tergantung temuan: penghapusan postingan Tugas atau rating, peringatan tertulis kepada pelaku, penangguhan sementara Akun, atau pemblokiran permanen Akun. Pengguna yang dilaporkan diberi tahu bila menerima peringatan, penangguhan, atau pemblokiran. Demi privasi para pihak, Pelapor tidak menerima pemberitahuan tentang hasil tinjauan.
+**Tinjauan dan tindakan**. Tim Papan Kerja meninjau laporan yang diterima dan, tergantung temuan, dapat mengambil tindakan, antara lain penghapusan postingan Tugas atau rating, peringatan tertulis kepada pelaku, penangguhan sementara Akun, atau pemblokiran permanen Akun. Papan Kerja tidak wajib memberi tahu Pelapor tentang hasil tinjauan.
 
 **Penghapusan postingan Tugas**. Tim Papan Kerja dapat menghapus postingan Tugas yang melanggar S&K. Tugas tersebut dibatalkan, nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas, dan Pekerja yang sudah diterima dilepas tanpa sanksi. Penghapusan ini tidak dilakukan apabila Pekerja sudah mengirim bukti pekerjaan atau pembayarannya sedang dalam keberatan, negosiasi, atau sengketa; kasus seperti itu diselesaikan melalui Pasal 9.
 
-**Moderasi otomatis**. Aplikasi menyaring kata-kata terlarang dalam fitur chat secara otomatis. Pesan yang mengandung kata terlarang diganti dengan tulisan "[pesan disaring otomatis]". Tim Papan Kerja tidak membaca chat secara rutin; chat Tugas hanya dibaca oleh Tim Papan Kerja apabila Tugasnya sedang dalam sengketa, apabila chat tersebut dilaporkan, atau (khusus admin Master) setelah chat diarsipkan.
+**Moderasi otomatis**. Aplikasi menyaring kata-kata terlarang dalam fitur chat secara otomatis.
 
-**Pesan langsung dari Tim Papan Kerja**. Tim Papan Kerja dapat memulai percakapan pribadi (direct message) dengan Pengguna untuk keperluan dukungan, verifikasi tambahan, atau klarifikasi atas suatu laporan/sengketa. Percakapan ini muncul di Kotak Pesan Anda dengan label "Tim Papan Kerja" dan Anda dapat membalas kapan saja. Percakapan tersebut tidak dianggap sebagai komunikasi pemasaran. Berbeda dengan obrolan tugas yang disembunyikan dan dikunci setelah 122 jam tanpa pesan baru, percakapan dengan Tim Papan Kerja tidak disembunyikan, tidak dikunci, dan tidak diarsipkan otomatis; percakapan ini baru dihapus setelah 5 tahun tanpa pesan baru, sesuai Kebijakan Privasi.
+**Akses chat**. Chat dapat dibaca oleh para pihak dalam percakapan tersebut. Tim Papan Kerja dapat membaca chat untuk menangani sengketa, laporan, keselamatan, dan kepatuhan hukum.
 
-**Siklus hidup obrolan tugas**. Obrolan Tugas yang sudah mempekerjakan Pekerja menjadi hanya-baca (tidak dapat lagi mengirim pesan baru) segera setelah Tugas mencapai status final (selesai, dibatalkan, kedaluwarsa). Obrolan diarsipkan 12 jam setelah ditutup, atau setelah 122 jam tanpa pesan baru apabila Tugasnya tidak sedang berjalan. Setelah diarsipkan, obrolan tidak dapat lagi dibuka oleh para pihak dan disimpan hanya untuk keperluan audit sesuai jangka waktu pada Kebijakan Privasi. Selain itu, obrolan Tugas yang tidak menerima pesan baru selama 122 jam disembunyikan dari Kotak Pesan dan tidak dapat lagi dipakai untuk mengirim pesan, termasuk apabila Tugasnya masih berjalan. Obrolan tanya-jawab sebelum Pekerja diterima langsung dihapus saat lamaran ditolak atau ditarik, saat Pekerja lain diterima, atau saat Pemberi Tugas membatalkan Tugas sebelum ada Pekerja yang diterima. Apabila Tugas berakhir dengan cara lain (misalnya kedaluwarsa atau dihapus oleh Tim Papan Kerja), atau penghapusan otomatis tersebut gagal, obrolan tanya-jawab diarsipkan setelah 122 jam tanpa pesan baru dan disimpan hanya untuk keperluan audit sesuai Kebijakan Privasi; namun apabila Pemberi Tugas menghapus Tugas yang kedaluwarsa atau dibatalkan tersebut dari riwayatnya, obrolan tanya-jawab yang belum diarsipkan langsung dihapus.
+**Pesan langsung dari Tim Papan Kerja**. Tim Papan Kerja dapat memulai percakapan pribadi (direct message) dengan Pengguna untuk keperluan dukungan, verifikasi tambahan, atau klarifikasi atas suatu laporan/sengketa, dan Anda dapat membalasnya melalui Aplikasi. Mengenai penyimpanan percakapan ini, lihat Kebijakan Privasi.
+
+**Siklus hidup obrolan tugas**. Obrolan Tugas dapat secara otomatis menjadi hanya-baca, disembunyikan, diarsipkan, atau dihapus sesuai status Tugas atau lamaran dan lamanya waktu tanpa pesan baru. Obrolan yang telah diarsipkan atau dihapus tidak dapat lagi dibuka oleh para pihak. Mengenai penyimpanan obrolan, lihat Kebijakan Privasi.
 
 #### 11.5. Hak Memblokir Pengguna Lain
 
 Setiap Pengguna berhak memblokir Pengguna lain melalui fitur "Blokir Pengguna" yang tersedia pada profil Pengguna. Setelah pemblokiran:
-- Anda dan Pengguna yang diblokir tidak dapat saling mengirim pesan chat (berlaku dua arah), kecuali chat Tugas yang sedang berjalan di antara Anda berdua, yang tetap terbuka sampai Tugas tersebut selesai (dengan batas 122 jam tanpa pesan baru sebagaimana Pasal 11.4);
+- Anda dan Pengguna yang diblokir tidak dapat saling mengirim pesan chat (berlaku dua arah), kecuali chat Tugas yang sedang berjalan di antara Anda berdua, yang tetap terbuka sampai Tugas tersebut selesai (dengan tunduk pada siklus hidup obrolan tugas pada Pasal 11.4);
 - Lamaran yang masih menunggu keputusan di antara Anda berdua otomatis ditutup;
 - Anda dan Pengguna yang diblokir tidak dapat melamar Tugas yang diposting pihak lainnya, dan tidak dapat diterima untuk Tugas pihak lainnya;
 - Tugas dan lamaran dari Pengguna yang diblokir tidak ditampilkan kepada Anda.
@@ -363,8 +356,8 @@ Papan Kerja menerapkan **kebijakan tanpa toleransi (zero tolerance)** terhadap m
 
 1. **Platform khusus dewasa.** Aplikasi hanya diperuntukkan bagi pengguna berusia **18 (delapan belas) tahun ke atas** (lihat Pasal 3). Papan Kerja tidak ditujukan untuk dan tidak boleh digunakan oleh anak di bawah umur.
 2. **Dilarang keras.** Dilarang membuat, mengunggah, menyimpan, mengirim, membagikan, menautkan, atau memfasilitasi CSAE atau konten apa pun yang mengeksploitasi atau membahayakan anak melalui chat, profil, deskripsi Tugas, bukti pekerjaan, atau bagian mana pun dari Aplikasi.
-3. **Cara melapor.** Siapa pun dapat melaporkan dugaan CSAE atau masalah keselamatan anak melalui tombol **"Laporkan"** pada profil Pengguna, atau ikon bendera (Laporkan) pada layar chat dan detail Tugas (lihat Pasal 11.4), atau secara langsung melalui surel **support@papankerja.com** dengan subjek "Keselamatan Anak". Laporan dapat disampaikan kapan saja (24/7).
-4. **Tindakan kami.** Setiap laporan CSAE ditangani sebagai prioritas tertinggi. Papan Kerja akan: (a) menghapus konten dan menangguhkan/memblokir akun terkait secara permanen; (b) menyimpan bukti yang relevan sesuai ketentuan hukum; serta (c) melaporkan kepada pihak berwajib, termasuk Kepolisian Negara Republik Indonesia dan/atau lembaga perlindungan anak yang berwenang, sesuai peraturan perundang-undangan yang berlaku.
+3. **Cara melapor.** Siapa pun dapat melaporkan dugaan CSAE atau masalah keselamatan anak melalui tombol **"Laporkan"** pada profil Pengguna, atau ikon bendera (Laporkan) pada layar chat dan detail Tugas (lihat Pasal 11.4), atau secara langsung melalui surel **support@papankerja.com** dengan subjek "Keselamatan Anak".
+4. **Tindakan kami.** Atas laporan CSAE yang terkonfirmasi setelah ditinjau, Papan Kerja akan: (a) menghapus konten dan menangguhkan/memblokir akun terkait; (b) menyimpan bukti yang relevan sesuai ketentuan hukum; serta (c) melaporkan kepada pihak berwajib, termasuk Kepolisian Negara Republik Indonesia dan/atau lembaga perlindungan anak yang berwenang, sesuai peraturan perundang-undangan yang berlaku.
 5. **Narahubung keselamatan anak.** Pertanyaan, pemberitahuan, atau permintaan dari pihak berwenang maupun dari penyedia platform distribusi (misalnya Google Play) terkait keselamatan anak dan CSAE dapat ditujukan kepada narahubung keselamatan anak Papan Kerja di **support@papankerja.com**.
 
 ### 12. Strike, Penangguhan, dan Pemblokiran Akun
@@ -373,15 +366,14 @@ Papan Kerja menerapkan **kebijakan tanpa toleransi (zero tolerance)** terhadap m
 
 Strike pembatalan diberikan kepada:
 - **Pekerja** yang membatalkan Tugas setelah diterima, atau yang tidak mengirim bukti hingga jendela negosiasi pasca-tenggat berakhir tanpa kesepakatan (Pasal 9.3), atau yang dikenai strike melalui keputusan sengketa (Pasal 9.5);
-- **Pemberi Tugas** yang membatalkan Tugas setelah lamaran diterima dan jendela negosiasi 24 jam berakhir tanpa kesepakatan maupun sengketa (Pasal 9.4), atau yang dikenai strike melalui keputusan sengketa (Pasal 9.5).
+- **Pemberi Tugas** yang membatalkan Tugas setelah lamaran diterima dan jendela negosiasi berakhir tanpa kesepakatan maupun sengketa (Pasal 9.4), atau yang dikenai strike melalui keputusan sengketa (Pasal 9.5).
 
 Mekanismenya sebagai berikut:
 - Setiap strike langsung memberlakukan penangguhan selama 3 jam (bagi Pekerja: melamar Tugas dan diterima untuk Tugas; bagi Pemberi Tugas: memposting Tugas).
 - Setiap **3 strike dalam kurun 7 hari** dihitung sebagai 1 (satu) putaran dan memberlakukan **penangguhan 3 hari** dengan cakupan yang sama; penghitungan strike kemudian disetel ulang. Setiap putaran berikutnya juga memberlakukan penangguhan 3 hari.
-- Strike pembatalan tidak pernah membuat Akun terkunci atau diblokir. Pemblokiran Akun hanya dijatuhkan oleh Tim Papan Kerja (Pasal 12.2).
 - Penangguhan karena strike bukan status "Akun ditangguhkan" sebagaimana Pasal 12.2: selama penangguhan ini, Tugas yang sedang berjalan tetap dapat diselesaikan dan saldo Dompet tetap dapat ditarik.
-- Hanya strike dalam 7 hari terakhir yang dihitung untuk satu putaran. Strike dikosongkan saat satu putaran tercapai; strike yang belum membentuk putaran disimpan sebagai riwayat selama 30 hari, dan catatan putaran disimpan selama 90 hari sebagai riwayat. Catatan yang lebih lama dihapus saat strike berikutnya dicatat atau saat disetel ulang oleh admin Master.
-- Pengguna diberi tahu melalui notifikasi setiap kali menerima strike, beserta lama penangguhannya, dan ketika penangguhan berakhir, kecuali apabila Akun sedang diblokir atau dalam proses penghapusan; berakhirnya penangguhan karena strike juga tidak diberitahukan selama penangguhan Akun oleh Tim Papan Kerja masih berjalan. Jumlah strike dalam 7 hari terakhir dapat dilihat di halaman Profil.
+- Mengenai penyimpanan riwayat strike, lihat Kebijakan Privasi.
+- Pengguna diberi tahu melalui notifikasi saat menerima strike, kecuali dalam keadaan tertentu (misalnya saat Akun sedang diblokir atau dalam proses penghapusan).
 - Tim Papan Kerja dapat mencabut penangguhan lebih awal.
 - Pembatalan tidak mengurangi rating Pekerja. Sebagai gantinya, Pemberi Tugas dapat memberi rating kepada Pekerja atas Tugas yang dibatalkan Pekerja (Pasal 10.1).
 
@@ -392,11 +384,11 @@ Mekanismenya sebagai berikut:
 - **Akun diblokir** — pemblokiran permanen akibat pelanggaran berat; saldo Dompet menjadi subjek tinjauan Tim Papan Kerja sebelum dapat dicairkan.
 
 Saat Akun ditangguhkan atau diblokir: Tugas terbuka milik Akun tersebut yang belum memiliki Pekerja dibatalkan dan nilai Tugasnya dikembalikan ke Dompet; lamaran yang masih menunggu ditutup; sedangkan Tugas yang sudah berjalan tetap berlanjut dan dapat diselesaikan, termasuk melalui chat Tugas tersebut. Pihak lain dalam Tugas yang sedang berjalan akan diberi tahu bahwa akun pihak tersebut sedang dibatasi.
-- **Menunggu penghapusan** — Akun yang diajukan untuk penghapusan paksa oleh Papan Kerja dengan masa tenggang sekitar 30 hari (dapat dipersingkat oleh Tim Papan Kerja); Pengguna diberi tahu melalui notifikasi, dan selama masa ini Akun tidak dapat digunakan. Setelah masa tenggang berakhir, saldo Dompet dicairkan ke akun pencairan utama Pengguna yang valid dan aktif, dikurangi biaya penarikan (Pasal 8.3), lalu Akun dihapus. Saldo Dompet hangus dan tidak dicairkan apabila tidak ada akun pencairan utama yang valid dan aktif, saldo kosong atau di bawah batas minimum penarikan (Rp 15.000), Tim Papan Kerja memutuskan demikian karena pelanggaran berat (misalnya penipuan), atau mitra pemroses pembayaran menolak pencairan secara pasti. Apabila pencairan yang sudah diproses kemudian gagal, penanganannya dilakukan oleh Tim Papan Kerja. Saat penghapusan paksa diajukan, seluruh Tugas Akun tersebut yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja (termasuk yang masih dibuka, sedang berjalan, menunggu konfirmasi, atau dalam keberatan, negosiasi, maupun sengketa), langsung dibatalkan: nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas, Pekerja yang sudah diterima dilepas tanpa strike dan tanpa pembayaran, dan sengketa yang masih terbuka ditutup tanpa keputusan.
+- **Menunggu penghapusan** — Akun yang diajukan untuk penghapusan paksa oleh Papan Kerja dengan masa tenggang sekitar 30 hari (dapat dipersingkat oleh Tim Papan Kerja); Pengguna diberi tahu melalui notifikasi, dan selama masa ini Akun tidak dapat digunakan. Setelah masa tenggang berakhir, saldo Dompet dicairkan ke akun pencairan utama Pengguna yang valid dan aktif, dikurangi biaya penarikan (Pasal 8.3), lalu Akun dihapus. Saldo Dompet hangus dan tidak dicairkan apabila tidak ada akun pencairan utama yang valid dan aktif, saldo kosong atau di bawah batas minimum penarikan (Pasal 8.3), Tim Papan Kerja memutuskan demikian karena pelanggaran berat (misalnya penipuan), atau mitra pemroses pembayaran menolak pencairan secara pasti. Apabila pencairan yang sudah diproses kemudian gagal, penanganannya dilakukan oleh Tim Papan Kerja. Saat penghapusan paksa diajukan, seluruh Tugas Akun tersebut yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja (termasuk yang masih dibuka, sedang berjalan, menunggu konfirmasi, atau dalam keberatan, negosiasi, maupun sengketa), langsung dibatalkan: nilai Tugas di escrow dikembalikan ke Dompet Pemberi Tugas, Pekerja yang sudah diterima dilepas tanpa strike dan tanpa pembayaran, dan sengketa yang masih terbuka ditutup tanpa keputusan.
 
 #### 12.3. Banding
 
-Pengguna yang Akunnya ditangguhkan atau diblokir dapat mengajukan banding melalui support@papankerja.com dalam waktu 14 hari kalender sejak pemberitahuan. Tim Papan Kerja akan meninjau dan memberikan keputusan akhir dalam waktu 14 hari kerja. Banding ini berlaku untuk penangguhan dan pemblokiran Akun oleh Tim Papan Kerja (Pasal 12.2). Strike pembatalan dan penangguhan karena strike (Pasal 12.1) bukan penangguhan Akun; atas strike tersebut, Pengguna dapat meminta peninjauan oleh manusia sebagaimana diatur dalam Kebijakan Privasi bagian 9.
+Pengguna yang Akunnya ditangguhkan atau diblokir dapat mengajukan banding melalui support@papankerja.com dalam waktu 14 hari kalender sejak pemberitahuan. Tim Papan Kerja akan meninjau banding tersebut dan memberikan keputusan akhir. Banding ini berlaku untuk penangguhan dan pemblokiran Akun oleh Tim Papan Kerja (Pasal 12.2). Strike pembatalan dan penangguhan karena strike (Pasal 12.1) bukan penangguhan Akun; atas strike tersebut, Pengguna dapat meminta peninjauan oleh manusia sebagaimana diatur dalam Kebijakan Privasi bagian 9.
 
 #### 12.4. Penangguhan Karena Aktivitas Mencurigakan
 
@@ -404,17 +396,7 @@ Kami berhak meninjau, membatasi, menangguhkan, atau menahan sementara transaksi,
 
 #### 12.5. Pembatalan Karena Keadaan Kahar (Force Majeure)
 
-Pekerja atau Pemberi Tugas dapat mengajukan pembatalan tanpa strike apabila kegagalan melaksanakan Tugas disebabkan oleh keadaan kahar (force majeure), termasuk namun tidak terbatas pada:
-
-- bencana alam;
-- kecelakaan;
-- gangguan jaringan besar;
-- kerusuhan;
-- pandemi;
-- kebijakan pemerintah;
-- atau keadaan lain di luar kendali wajar Pengguna.
-
-Papan Kerja berhak meminta bukti pendukung yang wajar sebelum menyetujui pembatalan tanpa penalti. Pasal ini berbeda dari Pasal 19, yang mengatur ketersediaan Aplikasi secara umum.
+Apabila kegagalan melaksanakan Tugas disebabkan oleh keadaan kahar (force majeure), seperti bencana alam, kecelakaan, kerusuhan, atau keadaan lain di luar kendali wajar Pengguna, Papan Kerja dapat, atas kebijakannya sendiri, membebaskan Pengguna dari strike pembatalan dan dapat meminta bukti pendukung yang wajar. Pasal ini berbeda dari Pasal 19, yang mengatur ketersediaan Aplikasi secara umum.
 
 ### 13. Penghentian dan Penghapusan Akun
 
@@ -422,9 +404,9 @@ Papan Kerja berhak meminta bukti pendukung yang wajar sebelum menyetujui pembata
 
 Anda dapat menghapus Akun Anda kapan saja melalui menu Profil → Pengaturan → Hapus Akun (panduan lengkap di [halaman Hapus Akun](hapus-akun.html)). Penghapusan akan:
 - Menghapus data pribadi Anda sesuai Kebijakan Privasi;
-- Tidak menghapus data yang wajib atau perlu kami simpan untuk jangka waktu tertentu, yaitu catatan transaksi keuangan, riwayat Tugas yang sudah selesai, dibatalkan, atau kedaluwarsa termasuk keberatan dan sengketanya, pesan obrolan, pesan kepada Tim Papan Kerja, laporan, rating, dan log audit, sebagaimana diatur dalam Kebijakan Privasi bagian 7.
+- Tidak menghapus data yang wajib atau perlu kami simpan untuk jangka waktu tertentu, antara lain catatan transaksi keuangan dan riwayat Tugas, sebagaimana diatur dalam Kebijakan Privasi bagian 7.
 
-Aplikasi akan menolak penghapusan Akun sampai: saldo Dompet yang masih dapat dicairkan sudah dicairkan dan tidak ada penarikan yang sedang diproses; tidak ada Tugas yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja, termasuk Tugas yang masih dibuka menunggu pelamar, sedang berjalan, menunggu konfirmasi, atau dalam negosiasi, keberatan, maupun sengketa; dan Akun tidak sedang ditangguhkan, diblokir, atau dalam proses penghapusan oleh Papan Kerja (penangguhan otomatis karena strike pembatalan, Pasal 12.1, tidak menghalangi penghapusan). Sisa saldo di bawah batas minimum penarikan (Rp15.000) yang tidak dapat dicairkan akan hangus saat Akun dihapus.
+Aplikasi akan menolak penghapusan Akun sampai: saldo Dompet yang masih dapat dicairkan sudah dicairkan dan tidak ada penarikan yang sedang diproses; tidak ada Tugas yang belum selesai, baik sebagai Pemberi Tugas maupun Pekerja, termasuk Tugas yang masih dibuka menunggu pelamar, sedang berjalan, menunggu konfirmasi, atau dalam negosiasi, keberatan, maupun sengketa; dan Akun tidak sedang ditangguhkan, diblokir, atau dalam proses penghapusan oleh Papan Kerja (penangguhan otomatis karena strike pembatalan, Pasal 12.1, tidak menghalangi penghapusan). Sisa saldo di bawah batas minimum penarikan (Pasal 8.3) yang tidak dapat dicairkan akan hangus saat Akun dihapus.
 
 #### 13.2. Penghentian oleh Papan Kerja
 
@@ -432,7 +414,7 @@ Papan Kerja berhak menangguhkan atau menghentikan Akun Anda dengan atau tanpa pe
 - Pelanggaran S&K atau Kebijakan Privasi;
 - Aktivitas yang dicurigai sebagai penipuan, pencucian uang, atau pelanggaran hukum;
 - Permintaan pihak berwenang;
-- Penghentian operasional Papan Kerja (dengan pemberitahuan minimal 30 hari, kecuali keadaan darurat).
+- Penghentian operasional Papan Kerja (dengan pemberitahuan terlebih dahulu bila memungkinkan).
 
 ### 14. Kekayaan Intelektual Papan Kerja
 
@@ -494,7 +476,7 @@ Kewajiban ganti rugi ini juga mencakup, namun tidak terbatas pada, klaim yang ti
 
 ### 18. Pajak
 
-Setiap Pengguna bertanggung jawab atas kewajiban perpajakan masing-masing, termasuk PPh dan PPN (jika berlaku), atas pendapatan yang diperoleh atau biaya yang dikeluarkan melalui Aplikasi. Papan Kerja dapat memungut dan menyetorkan PPh atas Biaya Platform kepada otoritas pajak Indonesia sesuai peraturan yang berlaku.
+Setiap Pengguna bertanggung jawab atas kewajiban perpajakan masing-masing, termasuk PPh dan PPN (jika berlaku), atas pendapatan yang diperoleh atau biaya yang dikeluarkan melalui Aplikasi. Papan Kerja dapat memotong atau memungut pajak apabila diwajibkan oleh peraturan perundang-undangan yang berlaku.
 
 
 ### 19. Force Majeure
@@ -512,7 +494,7 @@ Anda setuju untuk menerima komunikasi tersebut secara elektronik, yang memiliki 
 
 ### 21. Perubahan Syarat dan Ketentuan
 
-Papan Kerja dapat memperbarui S&K dari waktu ke waktu. Perubahan material akan diberitahukan paling lambat **7 hari kalender** sebelum berlaku, di halaman ini dengan tanggal pembaruan, dan bila memungkinkan juga melalui Aplikasi. Penggunaan Aplikasi setelah tanggal berlaku perubahan menunjukkan persetujuan Anda atas versi terbaru. Jika Anda tidak setuju, Anda dapat menghentikan penggunaan dan menghapus Akun sebelum tanggal berlaku.
+Papan Kerja dapat memperbarui S&K dari waktu ke waktu. Perubahan diumumkan di halaman ini dengan tanggal pembaruan dan, bila memungkinkan, juga melalui Aplikasi. Penggunaan Aplikasi setelah tanggal berlaku perubahan menunjukkan persetujuan Anda atas versi terbaru. Jika Anda tidak setuju, Anda dapat menghentikan penggunaan dan menghapus Akun.
 
 ### 22. Hukum yang Berlaku dan Penyelesaian Sengketa
 
@@ -550,7 +532,7 @@ Untuk pertanyaan, keluhan, atau permintaan terkait S&K ini:
 
 ## 🇬🇧 English (Reference Translation)
 
-> The Bahasa Indonesia version above is the authoritative version. This English section is a reference translation for international parties (e.g., Google Play review) and future expansion.
+> The Bahasa Indonesia version above is the authoritative version. This English section is a reference translation.
 
 ### 1. Introduction and Acceptance
 
@@ -575,7 +557,7 @@ These Terms are effective from **1 December 2026** (last updated: 1 December 202
 | **Task Poster (PT)** | A User who posts Tasks on the App and pays a Worker for performance |
 | **Worker** | A User who applies for and/or performs Tasks from a Task Poster |
 | **Task** | A freelance or daily-task job posted by a Task Poster on the App |
-| **Platform Fee** | The fee Papan Kerja collects on each completed Task: 10% (ten percent) of the Task value, unless a different rate is set for a specific Task (see Section 8.1 of the Indonesian text) |
+| **Platform Fee** | The fee Papan Kerja collects on each completed Task, as set out in Section 8.1 of the Indonesian text |
 | **App Wallet** | The User's virtual balance in the App, managed through payment partner Durianpay |
 | **Escrow** | The temporary holding of Task payment funds by Papan Kerja (via Durianpay) until the Task is completed |
 | **Durianpay** | A Bank Indonesia-licensed Payment Service Provider (PJP), operated by PT Durian Pay Indonesia, processing payments in the App |
@@ -595,7 +577,7 @@ To use the App, you must:
 
 #### 3.2. Identity Verification
 
-To apply for and perform Tasks as a Worker, you must verify your identity by uploading a KTP photo and a selfie per the App's instructions. Task Posters do not need KTP verification to post Tasks. Verification is required to confirm the Worker's age and identity and to prevent fraud. A KTP may be submitted up to 3 times; after a third rejection, contact the Papan Kerja Team through the Help menu to reopen submissions. In addition to a verified KTP, a Worker must have a profile photo and an active payout account (bank account or e-wallet) in the App before applying for Tasks.
+To apply for and perform Tasks as a Worker, you must verify your identity by uploading a KTP photo and a selfie per the App's instructions. Task Posters do not need KTP verification to post Tasks. Verification is required to confirm the Worker's age and identity and to prevent fraud. The KTP photo and selfie may be submitted up to 3 times; after a third rejection, contact the Papan Kerja Team. In addition to a verified KTP, a Worker must have a profile photo and an active payout account (bank account or e-wallet) in the App before applying for Tasks.
 
 You represent that all information you provide is true, accurate, and current. Papan Kerja may refuse verification or suspend/cancel Accounts found to have submitted false data.
 
