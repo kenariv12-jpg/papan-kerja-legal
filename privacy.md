@@ -7,7 +7,7 @@
 
 Selamat datang di **Papan Kerja**, sebuah platform pasar (marketplace) yang menghubungkan pemberi tugas dengan pekerja harian/freelance di Indonesia. Kebijakan Privasi ini menjelaskan bagaimana **PT Papan Kerja Nusantara** ("Papan Kerja", "kami") mengumpulkan, menggunakan, menyimpan, dan melindungi data pribadi Anda saat Anda menggunakan aplikasi Papan Kerja (selanjutnya disebut "Aplikasi").
 
-Kebijakan ini berlaku efektif sejak **17 Desember 2026** (pembaruan terakhir: 17 Desember 2026) dan disusun untuk mematuhi:
+Kebijakan ini berlaku efektif sejak **27 Desember 2026** (pembaruan terakhir: 27 Desember 2026) dan disusun untuk mematuhi:
 - Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi ("UU PDP")
 - Peraturan Pemerintah Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik
 - Peraturan Pemerintah Nomor 80 Tahun 2019 tentang Perdagangan Melalui Sistem Elektronik ("PP 80/2019")
@@ -58,7 +58,7 @@ Aplikasi hanya meminta izin perangkat berikut, dan hanya untuk fitur yang disebu
 
 - **Kamera**: untuk mengambil foto profil, foto KTP dan foto selfie verifikasi, serta foto tugas, obrolan, dan bukti pekerjaan. Aplikasi hanya mengambil foto dengan kamera; Aplikasi tidak merekam video maupun suara.
 - **Galeri foto dan berkas**: untuk mengambil foto, video bukti pekerjaan, atau dokumen yang Anda pilih sendiri. Aplikasi hanya mengambil berkas yang Anda pilih. Pada Android di bawah versi 13, sistem meminta izin akses penyimpanan agar Anda dapat memilih foto.
-- **Lokasi**: hanya dibaca saat Aplikasi sedang dibuka (lihat "Lokasi tugas", "Lokasi real-time saat bekerja", dan "Perkiraan area pengguna" di atas).
+- **Lokasi**: untuk menampilkan tugas di sekitar Anda, jarak, dan peta, serta untuk fitur lokasi lain yang dijelaskan di atas; hanya dibaca saat Aplikasi sedang dibuka (lihat "Lokasi tugas", "Lokasi real-time saat bekerja", dan "Perkiraan area pengguna" di atas).
 - **Notifikasi**: untuk mengirim pemberitahuan tentang tugas, obrolan, dan akun Anda.
 
 Aplikasi tidak meminta akses ke mikrofon, kontak, SMS, atau riwayat panggilan Anda.
@@ -130,7 +130,7 @@ Setiap jangka waktu di bawah ini dihitung sejak data diperoleh kecuali disebutka
 Kami menerapkan langkah-langkah teknis dan organisasi untuk melindungi Data Pribadi Anda:
 
 - **Pengamanan data**: data yang dikirim antara Aplikasi dan server kami, serta data yang disimpan di server, dilindungi dengan enkripsi.
-- **Kontrol akses**: akses data dibatasi untuk pemilik dan pihak yang berwenang, kecuali data yang ditampilkan kepada pengguna lain, antara lain postingan tugas (lihat "Lokasi tugas" di bagian 3.1), profil pengguna (antara lain nama, foto, cara masuk (nomor telepon, email, atau Google), tanggal bergabung, peran staf, rating, peringkat, jumlah tugas selesai, status verifikasi KTP, status akun (misalnya ditangguhkan, diblokir, atau dalam proses penghapusan) beserta waktu berakhirnya, waktu berakhirnya penangguhan karena strike pembatalan, dan waktu berakhirnya pembekuan saldo dompet), serta rating bintang yang sudah tampil (termasuk siapa memberi rating kepada siapa untuk tugas apa), yang dapat dibaca semua pengguna yang sudah masuk. Foto KTP hanya dapat dilihat oleh pemiliknya dan Tim Papan Kerja. Obrolan tugas dapat dibaca oleh kedua pihak dalam tugas tersebut; Tim Papan Kerja dapat membacanya untuk menangani sengketa, laporan, keselamatan, dan kepatuhan hukum.
+- **Kontrol akses**: akses data dibatasi untuk pemilik dan pihak yang berwenang, kecuali data yang ditampilkan kepada pengguna lain, antara lain postingan tugas (lihat "Lokasi tugas" di bagian 3.1), profil pengguna (antara lain nama, foto, cara masuk (nomor telepon, email, Google, atau Apple), tanggal bergabung, peran staf, rating, peringkat, jumlah tugas selesai, status verifikasi KTP, status akun (misalnya ditangguhkan, diblokir, atau dalam proses penghapusan) beserta waktu berakhirnya, waktu berakhirnya penangguhan karena strike pembatalan, dan waktu berakhirnya pembekuan saldo dompet), serta rating bintang yang sudah tampil (termasuk siapa memberi rating kepada siapa untuk tugas apa), yang dapat dibaca semua pengguna yang sudah masuk. Foto KTP hanya dapat dilihat oleh pemiliknya dan Tim Papan Kerja. Obrolan tugas dapat dibaca oleh kedua pihak dalam tugas tersebut; Tim Papan Kerja dapat membacanya untuk menangani sengketa, laporan, keselamatan, dan kepatuhan hukum.
 - **Verifikasi keaslian aplikasi**: melalui Google Play Integrity API (Android) dan Apple App Attest/DeviceCheck (iPhone) untuk mencegah aplikasi tiruan.
 - **Pencatatan**: tindakan administratif yang sensitif dicatat dalam log audit.
 
@@ -192,7 +192,7 @@ Untuk pertanyaan, permintaan hak Subjek Data, atau keluhan terkait privasi:
 
 Welcome to **Papan Kerja**, a marketplace platform connecting task posters with freelance/daily workers in Indonesia. This Privacy Policy explains how **PT Papan Kerja Nusantara** ("Papan Kerja", "we") collects, uses, stores, and protects your personal data when you use the Papan Kerja application (the "App").
 
-This policy is effective as of **17 December 2026** (last updated: 17 December 2026) and is designed to comply with:
+This policy is effective as of **27 December 2026** (last updated: 27 December 2026) and is designed to comply with:
 - Law No. 27 of 2022 on Personal Data Protection ("PDP Law")
 - Government Regulation No. 71 of 2019 on the Implementation of Electronic Systems and Transactions
 - Government Regulation No. 80 of 2019 on Trading Through Electronic Systems ("GR 80/2019")
@@ -243,7 +243,7 @@ The App asks only for the following device permissions, and only for the feature
 
 - **Camera**: to take a profile photo, the KTP photo and verification selfie, and photos for jobs, chats, and proof of work. The App only takes photos with the camera; it does not record video or sound.
 - **Photo gallery and files**: to take a photo, a proof-of-work video, or a document that you choose yourself. The App only takes the files you choose. On Android below version 13, the system asks for storage access so that you can choose a photo.
-- **Location**: read only while the App is open (see "Job location", "Real-time location while working", and "User's approximate area" above).
+- **Location**: to show jobs near you, distances, and the map, and for the other location features described above; read only while the App is open (see "Job location", "Real-time location while working", and "User's approximate area" above).
 - **Notifications**: to send notices about your jobs, chats, and account.
 
 The App does not ask for access to your microphone, contacts, SMS, or call history.
@@ -315,7 +315,7 @@ Each period below runs from when the data was obtained unless stated otherwise. 
 We apply technical and organisational measures to protect your Personal Data:
 
 - **Data protection**: data sent between the App and our servers, and data stored on the servers, is protected with encryption.
-- **Access control**: access to data is limited to its owner and authorised parties, except data shown to other users, among other things job posts (see "Job location" in section 3.1), user profiles (among other things name, photo, sign-in method (phone, email or Google), join date, staff role, ratings, rank, completed-job count, KTP verification status, account status (for example suspended, banned, or being deleted) with its end time, the end time of a cancellation-strike suspension, and the end time of a wallet freeze), and published star ratings (including who rated whom for which job), which all signed-in users can read. KTP photos can be seen only by their owner and the Papan Kerja Team. Job chats can be read by the two parties of that job; the Papan Kerja Team can read them to handle disputes, reports, safety, and legal compliance.
+- **Access control**: access to data is limited to its owner and authorised parties, except data shown to other users, among other things job posts (see "Job location" in section 3.1), user profiles (among other things name, photo, sign-in method (phone, email, Google or Apple), join date, staff role, ratings, rank, completed-job count, KTP verification status, account status (for example suspended, banned, or being deleted) with its end time, the end time of a cancellation-strike suspension, and the end time of a wallet freeze), and published star ratings (including who rated whom for which job), which all signed-in users can read. KTP photos can be seen only by their owner and the Papan Kerja Team. Job chats can be read by the two parties of that job; the Papan Kerja Team can read them to handle disputes, reports, safety, and legal compliance.
 - **App integrity verification**: via the Google Play Integrity API (Android) and Apple App Attest/DeviceCheck (iPhone) to prevent counterfeit apps.
 - **Logging**: sensitive administrative actions are recorded in an audit log.
 

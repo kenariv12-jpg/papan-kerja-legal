@@ -15,7 +15,7 @@ Dengan mendaftarkan akun, mengakses, atau menggunakan Aplikasi, Anda menyatakan:
 
 **Jika Anda tidak menyetujui S&K ini, jangan mendaftar atau menggunakan Aplikasi.**
 
-S&K ini berlaku efektif sejak **9 Desember 2026** (pembaruan terakhir: 9 Desember 2026) dan menggantikan setiap versi sebelumnya.
+S&K ini berlaku efektif sejak **27 Desember 2026** (pembaruan terakhir: 27 Desember 2026) dan menggantikan setiap versi sebelumnya.
 
 ### 2. Definisi
 
@@ -116,6 +116,7 @@ Sebagai Pemberi Tugas, Anda wajib:
 7. **Memberikan rating secara jujur** berdasarkan kualitas pekerjaan yang sebenarnya.
 8. **Tidak meminta Pekerja melakukan pekerjaan di luar lingkup Tugas** yang telah disepakati.
 9. **Tidak memaksa atau menekan Pekerja** untuk membatalkan Tugas guna menghindari pembayaran.
+10. **Mengawasi pelaksanaan Tugas secara langsung** selama Tugas dikerjakan oleh Pekerja.
 
 Pelanggaran terhadap Pasal 5 ini dapat berakibat pada penangguhan atau pemblokiran Akun.
 
@@ -187,7 +188,7 @@ Apabila Tugas yang sama dibayar langsung, Biaya Layanan Posting-nya Rp 5.000, se
 
 Pengguna dapat melakukan top-up Dompet melalui metode pembayaran yang tersedia di Aplikasi. Saldo Dompet dapat digunakan untuk membayar Tugas atau dicairkan ke rekening bank atau e-wallet.
 
-**Biaya Layanan Top-up.** Setiap top-up dikenakan Biaya Layanan Top-up yang dibayar di luar jumlah yang masuk ke Dompet, dengan tingkatan yang sama seperti Biaya Layanan Posting untuk pembayaran langsung (Pasal 8.1), dihitung dari jumlah top-up. Contoh: top-up Rp 100.000 dikenakan Biaya Layanan Top-up Rp 5.000, sehingga Anda membayar Rp 105.000 dan saldo Dompet bertambah Rp 100.000. Jumlah top-up paling sedikit Rp 35.000 dan paling banyak Rp 10.000.000 per transaksi.
+**Biaya Layanan Top-up.** Setiap top-up dikenakan Biaya Layanan Top-up yang dibayar di luar jumlah yang masuk ke Dompet, dengan tingkatan yang sama seperti Biaya Layanan Posting untuk pembayaran langsung (Pasal 8.1), dihitung dari jumlah top-up. Contoh: top-up Rp 100.000 dikenakan Biaya Layanan Top-up Rp 5.000, sehingga Anda membayar Rp 105.000 dan saldo Dompet bertambah Rp 100.000. Jumlah top-up paling sedikit Rp 37.000 dan paling banyak Rp 10.000.000 per transaksi.
 
 #### 8.3. Penarikan Dana (Withdrawal)
 
@@ -546,7 +547,7 @@ By registering, accessing, or using the App, you confirm that:
 
 **If you do not agree to these Terms, do not register or use the App.**
 
-These Terms are effective from **9 December 2026** (last updated: 9 December 2026) and supersede all prior versions.
+These Terms are effective from **27 December 2026** (last updated: 27 December 2026) and supersede all prior versions.
 
 ### 2. Definitions
 
