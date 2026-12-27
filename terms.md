@@ -118,6 +118,8 @@ Sebagai Pemberi Tugas, Anda wajib:
 9. **Tidak memaksa atau menekan Pekerja** untuk membatalkan Tugas guna menghindari pembayaran.
 10. **Mengawasi pelaksanaan Tugas secara langsung** selama Tugas dikerjakan oleh Pekerja.
 
+**Pengawasan Tugas.** Papan Kerja tidak mengawasi, mengarahkan, atau hadir dalam pelaksanaan Tugas. Pengawasan pelaksanaan Tugas merupakan tanggung jawab Pemberi Tugas. Apabila pengawasan langsung tidak memungkinkan, misalnya untuk pengiriman atau pekerjaan daring, Pemberi Tugas memantau pelaksanaan Tugas semampunya. Pengawasan ini tidak menjadikan Pekerja sebagai pegawai Papan Kerja.
+
 Pelanggaran terhadap Pasal 5 ini dapat berakibat pada penangguhan atau pemblokiran Akun.
 
 ### 6. Kewajiban Pekerja
